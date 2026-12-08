@@ -51,6 +51,6 @@ Records show where people found and logged chanterelles, so busy areas also refl
 
 ## License
 
-Code is MIT and the original text, maps and screenshots are CC BY 4.0 (see [LICENSE](LICENSE)). GBIF records and the other sources above keep their own terms.
+Code is MIT. The original text, maps and screenshots are © Soyoun Son, all rights reserved (see [LICENSE](LICENSE)). GBIF records and the other sources above keep their own terms.
 
 Check with a local expert before eating anything you pick.

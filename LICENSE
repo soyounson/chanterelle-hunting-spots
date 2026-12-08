@@ -1,11 +1,13 @@
 Copyright (c) 2026 Soyoun Son
 
-This repository uses two licenses:
+This repository uses two sets of terms:
 
 - Code (HTML, JavaScript, CSS, Python scripts): MIT License, below.
 - Original content (text, charts, maps and screenshots made for this project):
-  Creative Commons Attribution 4.0 International (CC BY 4.0),
-  https://creativecommons.org/licenses/by/4.0/
+  all rights reserved. It is NOT covered by the MIT License. You may link to it
+  and quote short passages with attribution and a link back, as allowed by fair
+  use / fair dealing. Any other copying, republishing, translation or reuse
+  needs prior written permission from Soyoun Son.
 
 Third-party data, images and libraries keep their own licenses. GBIF occurrence records follow the license of each
 record (CC0, CC BY or CC BY-NC); climate normals, city names, map outlines and
